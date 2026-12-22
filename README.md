@@ -1,6 +1,6 @@
 # 🚀 Awesome Automação Telegram, Vendas no PIX & Divulgação Brasil (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-Curadoria oficial em português de **21 Bots de IA 24h no Telegram**, **269+ calculadoras e geradores gratuitos no navegador**, **86 playbooks PDF com QR Code vetorial** e **1123+ diagnósticos B2B de Google Maps em 55 cidades brasileiras** para vender todos os dias no PIX, Dólar (USD), Euro (EUR) e Peso Mexicano (MXN).
+Curadoria oficial em português de **21 Bots de IA 24h no Telegram**, **274+ calculadoras e geradores gratuitos no navegador**, **88 playbooks PDF com QR Code vetorial** e **1230+ diagnósticos B2B de Google Maps em 59 cidades brasileiras** para vender todos os dias no PIX, Dólar (USD), Euro (EUR) e Peso Mexicano (MXN).
 
 > 🎯 **Descubra em 15 segundos qual Bot ideal para seu negócio:** [https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/quiz-qual-bot-ideal-2027.html)
 > 🔥 **Vitrine Ofertas Relâmpago PIX (`R$ 5,90` a `R$ 19,90`):** [https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/ofertas-relampago-pix-590-990-telegram-2027.html)
@@ -27,7 +27,7 @@ Curadoria oficial em português de **21 Bots de IA 24h no Telegram**, **269+ cal
 
 ## 🛠️ Principais Ferramentas Web Gratuitas (`0` Login, `100%` Instantâneas)
 
-1. **Catálogo Pesquisável com `269+` Ferramentas IA Grátis:** [https://jr-fernando.github.io/viral-ai-tiktok-hub/diretorio-100-ferramentas-gratuitas-ia-marketing-vendas-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/diretorio-100-ferramentas-gratuitas-ia-marketing-vendas-2027.html)
+1. **Catálogo Pesquisável com `274+` Ferramentas IA Grátis:** [https://jr-fernando.github.io/viral-ai-tiktok-hub/diretorio-100-ferramentas-gratuitas-ia-marketing-vendas-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/diretorio-100-ferramentas-gratuitas-ia-marketing-vendas-2027.html)
 2. **Biblioteca com `82` E-books & Playbooks PDF Oficiais:** [https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
 3. **Diagnóstico Gratuito Google Maps B2B (`979+` Empresas em `42` Cidades):** [https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/diagnostico-gratuito-empresas-google-maps-brasil-2027.html)
 4. **Widget Gratuito 1-Linha de Atendimento IA 24h p/ Qualquer Site (`Widget v2`):** [https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-widget-botao-flutuante-telegram-ia-site-gratis-2027.html](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-widget-botao-flutuante-telegram-ia-site-gratis-2027.html)
@@ -42,3 +42,5 @@ Curadoria oficial em português de **21 Bots de IA 24h no Telegram**, **269+ cal
 
 - 📊 **Comparativo Oficial 21 Bots IA (PIX, USD, EUR & MXN):** https://jr-fernando.github.io/comparativo-21-bots-ia-telegram-pix-dolar-euro-2027/
 - 📉 **Simulador Financeiro Receita Perdida Google Maps B2B (1005+ Empresas):** https://jr-fernando.github.io/calculadora-receita-perdida-google-maps-ia-24h-2027/
+
+- 🤖 **Free `/llms.txt` Generator for ChatGPT & Perplexity GEO SEO:** https://jr-fernando.github.io/free-llms-txt-generator-chatgpt-perplexity-ai-seo-2027/
